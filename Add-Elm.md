@@ -9,13 +9,13 @@ Navigate inside the *web/* directory and create a new directory called *elm* for
 ```bash
 $ mkdir web/elm
 $ cd web/elm
-$ touch Main.elm
+$ touch web/elm/Main.elm
 ```
-The following instruction installs the core and html Elm Package (leave off the -y if you want to see what is happening)
+The following instruction installs the core and html Elm Package (leave off the -y if you want to see what is happening).
 
 ```bash
-elm package install -y
-elm package install evancz/elm-html -y
+$ elm package install -y
+$ elm package install elm-lang/html -y
 ```
 
 The, the *main.elm* file is opened in the editor and the following code is added to the file.
@@ -32,6 +32,8 @@ main =
  hello
 ```
 The *Main.elm* file creates a module called Main and then it imports the *Html* library to use its functions. The *Elm* application must have a *main* function that acts a its starting point.
+
+### Change the page layout 
 
 This page contents have been compiled from the following sources:
 
