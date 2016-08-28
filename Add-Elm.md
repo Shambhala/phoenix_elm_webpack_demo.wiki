@@ -15,7 +15,23 @@ The following instruction installs the core and html Elm Package (leave off the 
 
 ```bash
 elm package install -y
+elm package install evancz/elm-html -y
 ```
+
+The, the *main.elm* file is opened in the editor and the following code is added to the file.
+
+```elm
+module Main where
+
+import Html exposing (..)
+
+hello = 
+ text "Hello World"
+
+main = 
+ hello
+```
+The *Main.elm* file creates a module called Main and then it imports the *Html* library to use its functions. The *Elm* application must have a *main* function that acts a its starting point.
 
 This page contents have been compiled from the following sources:
 
