@@ -39,3 +39,4 @@ This page contents have been compiled from the following sources:
 
 * [Phoenix Elm Part 2](http://www.cultivatehq.com/posts/phoenix-elm-2/)
 * [Walkthrough introducing elm to a js web app](http://tech.noredink.com/post/126978281075/walkthrough-introducing-elm-to-a-js-web-app)
+* [Articles about Phoenix and Elm](medium.com/@diamondgfx/)
